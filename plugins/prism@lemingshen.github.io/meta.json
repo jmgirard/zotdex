@@ -1,0 +1,8 @@
+{
+  "id": "prism@lemingshen.github.io",
+  "name": "Prism",
+  "description": "Local-first, BYOK AI research assistant for Zotero 7–10",
+  "homepage": "https://lemingshen.github.io/Prism/",
+  "repoUrl": "https://github.com/lemingshen/Prism",
+  "updateUrl": "https://github.com/lemingshen/Prism/releases/download/release/update.json"
+}
