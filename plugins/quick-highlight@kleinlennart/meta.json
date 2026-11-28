@@ -1,0 +1,8 @@
+{
+  "id": "quick-highlight@kleinlennart",
+  "name": "Quick Highlight",
+  "description": "Snap PDF text selections to whole words and highlight with one key (H = toolbar color, 1-8 = color, Shift = underline).",
+  "homepage": "https://github.com/kleinlennart/zotero-quick-highlight",
+  "repoUrl": "https://github.com/kleinlennart/zotero-quick-highlight",
+  "updateUrl": "https://github.com/kleinlennart/zotero-quick-highlight/releases/latest/download/updates.json"
+}
