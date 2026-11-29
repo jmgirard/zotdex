@@ -1,0 +1,7 @@
+{
+  "id": "fulltext-plus@fulltext-plus.local",
+  "name": "Fulltext Plus",
+  "description": "Parallel, cancellable full-text finder, citation-metadata checker and local-folder PDF matcher for Zotero.",
+  "repoUrl": "https://github.com/lartpang/zotero-fulltext-plus",
+  "updateUrl": "https://github.com/lartpang/zotero-fulltext-plus/releases/latest/download/updates.json"
+}
