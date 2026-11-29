@@ -1,0 +1,7 @@
+{
+  "id": "star-rating@dogwy.github.io",
+  "name": "论文星级评分",
+  "description": "在 Zotero 文献列表中点击星星，以标签保存论文评分。",
+  "repoUrl": "https://github.com/DogWY/zotero-star-plugin",
+  "updateUrl": "https://raw.githubusercontent.com/DogWY/zotero-star-plugin/main/updates.json"
+}
