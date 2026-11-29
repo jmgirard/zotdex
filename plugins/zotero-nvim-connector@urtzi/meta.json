@@ -1,0 +1,8 @@
+{
+  "id": "zotero-nvim-connector@urtzi",
+  "name": "Zotero Neovim Connector",
+  "description": "Adds updateItem endpoint to the Zotero connector API for use with zotero.nvim",
+  "homepage": "https://github.com/urtzienriquez/zotero.nvim",
+  "repoUrl": "https://github.com/urtzienriquez/zotero.nvim",
+  "updateUrl": "https://github.com/urtzienriquez/zotero.nvim/releases/latest/download/update.json"
+}
