@@ -1,0 +1,7 @@
+{
+  "id": "zotero-ablesci@waytrue",
+  "name": "Zotero AbleSci",
+  "description": "Zotero 内确认文献信息、自动求助、监测与智能通道下载",
+  "repoUrl": "https://github.com/WaytrueDeng/zotero-ablesci",
+  "updateUrl": "https://raw.githubusercontent.com/WaytrueDeng/zotero-ablesci/main/updates.json"
+}
