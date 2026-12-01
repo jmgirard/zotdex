@@ -1,0 +1,7 @@
+{
+  "id": "zor@deepseek.local",
+  "name": "Zor - DeepSeek Sidebar",
+  "description": "A fixed left sidebar AI chat for Zotero, powered by DeepSeek or any OpenAI-compatible endpoint. Conversation history is saved and searchable.",
+  "repoUrl": "https://github.com/babysharks2/deepseek-zotero",
+  "updateUrl": "https://babysharks2.github.io/deepseek-zotero/updates.json"
+}
