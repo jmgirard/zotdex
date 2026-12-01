@@ -1,0 +1,7 @@
+{
+  "id": "obsidian-sync@zotero-obsidian",
+  "name": "Zotero Obsidian Sync",
+  "description": "Sync Zotero literature, annotations and highlights into Obsidian vault notes.",
+  "repoUrl": "https://github.com/XueDing2DeMao/zotero_obsidian",
+  "updateUrl": "https://github.com/XueDing2DeMao/zotero_obsidian/releases/latest/download/updates.json"
+}
