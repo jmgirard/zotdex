@@ -1,0 +1,8 @@
+{
+  "id": "ref-peek@ref-peek.local",
+  "name": "Ref Peek",
+  "description": "Click an internal link in the Zotero PDF reader (citation, figure, section) and see the target in the split-view side pane while the main pane stays where it is.",
+  "homepage": "https://github.com/lartpang/zotero-ref-peek",
+  "repoUrl": "https://github.com/lartpang/zotero-ref-peek",
+  "updateUrl": "https://github.com/lartpang/zotero-ref-peek/releases/latest/download/updates.json"
+}
