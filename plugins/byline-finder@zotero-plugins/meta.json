@@ -1,0 +1,7 @@
+{
+  "id": "byline-finder@zotero-plugins",
+  "name": "Byline Finder",
+  "description": "Fills missing authors and publication dates for saved webpages and PDFs, with sources and undo.",
+  "repoUrl": "https://github.com/soheilsa-dev/byline-finder",
+  "updateUrl": "https://raw.githubusercontent.com/soheilsa-dev/byline-finder/main/update.json"
+}
