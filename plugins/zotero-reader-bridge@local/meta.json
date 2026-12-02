@@ -1,0 +1,7 @@
+{
+  "id": "zotero-reader-bridge@local",
+  "name": "Zotero Reader Bridge",
+  "description": "Read the current location and selection in open Zotero readers.",
+  "repoUrl": "https://github.com/kltng/zotero-reader-plugin",
+  "updateUrl": "https://github.com/kltng/zotero-reader-plugin/releases/latest/download/updates.json"
+}
