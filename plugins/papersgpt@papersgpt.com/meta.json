@@ -1,0 +1,7 @@
+{
+  "id": "papersgpt@papersgpt.com",
+  "name": "papersgpt",
+  "description": "An agent harness inside Zotero — Deep Research reads, codes, runs web search, reproduces papers and polishes manuscripts on your PDFs; plus whole-library search, multi-PDF chat and AutoPilot reviews.",
+  "repoUrl": "https://github.com/papersgpt/papersgpt-for-zotero",
+  "updateUrl": "https://raw.githubusercontent.com/papersgpt/papersgpt-for-zotero/main/addon/updates.json"
+}
