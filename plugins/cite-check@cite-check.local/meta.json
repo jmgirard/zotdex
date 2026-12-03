@@ -1,0 +1,8 @@
+{
+  "id": "cite-check@cite-check.local",
+  "name": "Cite Check",
+  "description": "Checks whether each citation in a paper is supported by the cited source, and links the two PDFs with annotations.",
+  "homepage": "https://github.com/lartpang/zotero-cite-check",
+  "repoUrl": "https://github.com/lartpang/zotero-cite-check",
+  "updateUrl": "https://github.com/lartpang/zotero-cite-check/releases/latest/download/update.json"
+}
