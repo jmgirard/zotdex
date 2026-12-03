@@ -1,0 +1,8 @@
+{
+  "id": "if-grid-view@Shir0Ai",
+  "name": "IF Grid",
+  "description": "Show journal Impact Factors in the item list and browse your library in a grid/masonry card view with sorting. 在 Zotero 中显示期刊影响因子（IF），并提供宫格/瀑布流卡片视图与多种排序。",
+  "homepage": "https://github.com/Shir0Ai/zotero-if-grid",
+  "repoUrl": "https://github.com/Shir0Ai/zotero-if-grid",
+  "updateUrl": "https://raw.githubusercontent.com/Shir0Ai/zotero-if-grid/main/update.json"
+}
