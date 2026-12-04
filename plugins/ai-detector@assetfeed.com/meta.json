@@ -1,0 +1,8 @@
+{
+  "id": "ai-detector@assetfeed.com",
+  "name": "AssetFeed AI Detector",
+  "description": "Checks the abstract of an item or the text of a note for AI-written text with the AssetFeed AI Detector.",
+  "homepage": "https://github.com/assetfeed/zotero-assetfeed",
+  "repoUrl": "https://github.com/assetfeed/zotero-assetfeed",
+  "updateUrl": "https://github.com/assetfeed/zotero-assetfeed/releases/latest/download/update.json"
+}
