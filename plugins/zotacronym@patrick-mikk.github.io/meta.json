@@ -1,0 +1,8 @@
+{
+  "id": "zotacronym@patrick-mikk.github.io",
+  "name": "ZotAcronym",
+  "description": "Cites organization authors by their acronym, such as WHO for World Health Organization, in Word, LibreOffice and Google Docs, following each citation style's own rules.",
+  "homepage": "https://github.com/patrick-mikk/ZotAcronym#readme",
+  "repoUrl": "https://github.com/patrick-mikk/ZotAcronym",
+  "updateUrl": "https://github.com/patrick-mikk/ZotAcronym/releases/download/release/update-beta.json"
+}
