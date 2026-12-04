@@ -1,0 +1,8 @@
+{
+  "id": "zotero@naulon.app",
+  "name": "naulon",
+  "description": "Pin the passage you cite and check that the paper says what your sentence claims.",
+  "homepage": "https://github.com/naulonapp/naulon-zotero",
+  "repoUrl": "https://github.com/naulonapp/naulon-zotero",
+  "updateUrl": "https://github.com/naulonapp/naulon-zotero/releases/latest/download/updates.json"
+}
