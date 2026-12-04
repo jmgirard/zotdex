@@ -1,0 +1,8 @@
+{
+  "id": "zotero-scribe@zoterolabs.dev",
+  "name": "Zotero Scribe",
+  "description": "Zotero Scribe — AI reading and writing assistant for Zotero",
+  "homepage": "https://github.com/Vncntvx/zotero-scribe",
+  "repoUrl": "https://github.com/Vncntvx/zotero-scribe",
+  "updateUrl": "https://github.com/Vncntvx/zotero-scribe/releases/download/update/update.json"
+}
