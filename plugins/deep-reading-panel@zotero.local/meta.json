@@ -1,0 +1,8 @@
+{
+  "id": "deep-reading-panel@zotero.local",
+  "name": "zot-owl",
+  "description": "zot-owl：在 Zotero 原生条目面板里精读：地图、共读、一题一问、笔记与双语对照。",
+  "homepage": "https://github.com/ElsieHu/zot-owl",
+  "repoUrl": "https://github.com/ElsieHu/zot-owl",
+  "updateUrl": "https://raw.githubusercontent.com/ElsieHu/zot-owl/main/update.json"
+}
