@@ -1,0 +1,8 @@
+{
+  "id": "zoterowpsnotesync@mo-qc.github.io",
+  "name": "Zotero → WPS/Craft 笔记同步",
+  "description": "Sync Zotero items, notes, PDF links and annotations to WPS Notes and Craft via MCP",
+  "homepage": "https://github.com/mo-qc/mo-qc-zotero-wpsnote-sync#readme",
+  "repoUrl": "https://github.com/mo-qc/mo-qc-zotero-wpsnote-sync",
+  "updateUrl": "https://github.com/mo-qc/mo-qc-zotero-wpsnote-sync/releases/download/release/update.json"
+}
