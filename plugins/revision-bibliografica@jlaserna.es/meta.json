@@ -1,0 +1,7 @@
+{
+  "id": "revision-bibliografica@jlaserna.es",
+  "name": "Revisión bibliográfica",
+  "description": "Muestra en Mi biblioteca las fichas que necesitan revisión y el motivo.",
+  "repoUrl": "https://github.com/jlaserna/bibcheck",
+  "updateUrl": "https://github.com/jlaserna/bibcheck/releases/latest/download/updates.json"
+}
