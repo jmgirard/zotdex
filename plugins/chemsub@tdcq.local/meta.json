@@ -1,0 +1,7 @@
+{
+  "id": "chemsub@tdcq.local",
+  "name": "ChemSub · 化学式下标",
+  "description": "自动给文献标题中的化学式加下标，支持批量处理与撤销",
+  "repoUrl": "https://github.com/TDChouQ/zotero-chemsub",
+  "updateUrl": "https://raw.githubusercontent.com/TDChouQ/zotero-chemsub/main/update.json"
+}
