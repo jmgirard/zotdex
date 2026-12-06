@@ -1,0 +1,8 @@
+{
+  "id": "zotero-copy-pdf@workbuddy",
+  "name": "Copy PDF File",
+  "description": "Adds '复制 PDF 文件路径' and '复制 PDF 文件' to Zotero's tab context menu and item context menu.",
+  "homepage": "https://github.com/Zzt-flash/zotero-copy-pdf",
+  "repoUrl": "https://github.com/Zzt-flash/zotero-copy-pdf",
+  "updateUrl": "https://raw.githubusercontent.com/Zzt-flash/zotero-copy-pdf/main/updates.json"
+}
