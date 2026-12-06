@@ -1,0 +1,7 @@
+{
+  "id": "zotero-mineru-md@example.com",
+  "name": "MinerU Reader",
+  "description": "Convert PDF attachments with MinerU and save self-contained HTML to the original Zotero item.",
+  "repoUrl": "https://github.com/Ash-one/zotero-mineru-md",
+  "updateUrl": "https://github.com/Ash-one/zotero-mineru-md/releases/latest/download/updates.json"
+}
