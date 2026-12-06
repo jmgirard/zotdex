@@ -1,0 +1,8 @@
+{
+  "id": "minimize-zotero-to-tray-fix@awaksy.github.io",
+  "name": "Minimize Zotero To Tray Fix",
+  "description": "Minimize Zotero to the Windows system tray, with tray Quit/Restart, a safe global hotkey and a fast native helper.",
+  "homepage": "https://github.com/Awaksy/Minimize-Zotero-To-Tray-fix",
+  "repoUrl": "https://github.com/Awaksy/Minimize-Zotero-To-Tray-fix",
+  "updateUrl": "https://raw.githubusercontent.com/Awaksy/Minimize-Zotero-To-Tray-fix/main/update.json"
+}
