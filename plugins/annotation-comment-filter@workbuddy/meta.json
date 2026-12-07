@@ -1,0 +1,8 @@
+{
+  "id": "annotation-comment-filter@workbuddy",
+  "name": "Annotation Comment Filter",
+  "description": "Show only annotations that have a comment. Hides comment-less highlights in the items list.",
+  "homepage": "https://github.com/Zzt-flash/zotero-annotation-comment-filter",
+  "repoUrl": "https://github.com/Zzt-flash/zotero-annotation-comment-filter",
+  "updateUrl": "https://raw.githubusercontent.com/Zzt-flash/zotero-annotation-comment-filter/main/updates.json"
+}
