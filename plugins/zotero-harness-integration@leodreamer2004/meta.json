@@ -1,0 +1,8 @@
+{
+  "id": "zotero-harness-integration@leodreamer2004",
+  "name": "Zotero Harness Integration",
+  "description": "Open Zotero papers and their local sources in your agent harness.",
+  "homepage": "https://github.com/LeoDreamer2004/zotero-harness-integration",
+  "repoUrl": "https://github.com/LeoDreamer2004/zotero-harness-integration",
+  "updateUrl": "https://github.com/LeoDreamer2004/zotero-harness-integration/releases/latest/download/update.json"
+}
