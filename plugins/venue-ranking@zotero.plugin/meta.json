@@ -1,0 +1,8 @@
+{
+  "id": "venue-ranking@zotero.plugin",
+  "name": "Venue Ranking",
+  "description": "Shows venue ratings, conference acceptance rates, and citation metrics.",
+  "homepage": "https://github.com/jonsch318/zotero-venue-rank/",
+  "repoUrl": "https://github.com/jonsch318/zotero-venue-rank",
+  "updateUrl": "https://github.com/jonsch318/zotero-venue-rank/releases/latest/download/update.json"
+}
