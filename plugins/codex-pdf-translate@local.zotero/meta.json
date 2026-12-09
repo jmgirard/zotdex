@@ -1,0 +1,8 @@
+{
+  "id": "codex-pdf-translate@local.zotero",
+  "name": "Bilingual PDF Translate",
+  "description": "Translate Zotero PDFs with the local Codex CLI and BabelDOC.",
+  "homepage": "https://github.com/Cennyk-learner/zotero-codex-translate",
+  "repoUrl": "https://github.com/Cennyk-learner/zotero-codex-translate",
+  "updateUrl": "https://github.com/Cennyk-learner/zotero-codex-translate/releases/latest/download/update.json"
+}
