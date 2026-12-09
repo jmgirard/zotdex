@@ -1,0 +1,8 @@
+{
+  "id": "co-reader@dorazemon.github.io",
+  "name": "Co-Reader",
+  "description": "AI PDF co-reading assistant for Zotero with agentic PDF tools, context budget control, and pin anchoring",
+  "homepage": "https://github.com/DoraZemon/Co-Reader",
+  "repoUrl": "https://github.com/DoraZemon/Co-Reader",
+  "updateUrl": "https://github.com/DoraZemon/Co-Reader/releases/latest/download/update.json"
+}
