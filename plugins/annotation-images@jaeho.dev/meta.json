@@ -1,0 +1,8 @@
+{
+  "id": "annotation-images@jaeho.dev",
+  "name": "Annotation Images",
+  "description": "Keep tagged image annotations as PNG files, named by annotation key, in one folder per project, and tag a paired collection's area annotations",
+  "homepage": "https://github.com/jaehho/zotero-annotation-images",
+  "repoUrl": "https://github.com/jaehho/zotero-annotation-images",
+  "updateUrl": "https://github.com/jaehho/zotero-annotation-images/releases/latest/download/updates.json"
+}
