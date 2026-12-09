@@ -1,0 +1,8 @@
+{
+  "id": "reading-mentor@local.zotero",
+  "name": "文献导师 · Reading Mentor",
+  "description": "在 Zotero 阅读器中结合原文、当前页和选段进行多轮问答。",
+  "homepage": "https://github.com/huahsinsun/zotero-reading-mentor",
+  "repoUrl": "https://github.com/huahsinsun/zotero-reading-mentor",
+  "updateUrl": "https://github.com/huahsinsun/zotero-reading-mentor/releases/latest/download/updates.json"
+}
