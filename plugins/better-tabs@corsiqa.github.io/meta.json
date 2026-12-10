@@ -1,0 +1,8 @@
+{
+  "id": "better-tabs@corsiqa.github.io",
+  "name": "Better Tabs",
+  "description": "Tab groups, pinned tabs, previews and a searchable tab overview for Zotero.",
+  "homepage": "https://github.com/CorsiQa/zotero-better-tabs",
+  "repoUrl": "https://github.com/CorsiQa/zotero-better-tabs",
+  "updateUrl": "https://github.com/CorsiQa/zotero-better-tabs/releases/latest/download/updates.json"
+}
