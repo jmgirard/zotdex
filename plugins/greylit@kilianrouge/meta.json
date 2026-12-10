@@ -1,0 +1,8 @@
+{
+  "id": "greylit@kilianrouge",
+  "name": "GreyLit",
+  "description": "Metadata for grey literature: French institutional reports, web pages printed to PDF, news articles. Entity normalisation, Albert LLM fallback with quoted evidence.",
+  "homepage": "https://github.com/kilianrouge/zotero-greylit",
+  "repoUrl": "https://github.com/kilianrouge/zotero-greylit",
+  "updateUrl": "https://raw.githubusercontent.com/kilianrouge/zotero-greylit/main/updates.json"
+}
