@@ -1,0 +1,8 @@
+{
+  "id": "xitags@xixi.dev",
+  "name": "XiTags",
+  "description": "Shows item tags as colored chips in an items-list column. Click a cell to edit tags and tag colors.",
+  "homepage": "https://github.com/Mrxixixixi/XiTags",
+  "repoUrl": "https://github.com/Mrxixixixi/XiTags",
+  "updateUrl": "https://github.com/Mrxixixixi/XiTags/releases/latest/download/update.json"
+}
