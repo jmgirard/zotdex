@@ -1,0 +1,7 @@
+{
+  "id": "focus-reader-bridge@local",
+  "name": "Focus Reader Bridge",
+  "description": "Connects Zotero to Focus Reader: open items in Focus Reader from the context menu, two-way annotation sync (including group libraries), add or find PDFs for items, rename PDFs, add local PDFs to Zotero, manage collections, and add papers found online.",
+  "repoUrl": "https://github.com/Chennono/focus-reader",
+  "updateUrl": "https://raw.githubusercontent.com/Chennono/focus-reader/main/zotero-plugin/updates.json"
+}
