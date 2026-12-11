@@ -1,0 +1,7 @@
+{
+  "id": "fill-missing-metadata@opensource",
+  "name": "Fill Missing Metadata",
+  "description": "Shows what your library is missing and fills abstracts, DOIs, titles, authors and more from your PDFs and open databases. Never overwrites.",
+  "repoUrl": "https://github.com/vikrantsantor1/zotero-fill-missing-metadata",
+  "updateUrl": "https://github.com/vikrantsantor1/zotero-fill-missing-metadata/releases/latest/download/update.json"
+}
