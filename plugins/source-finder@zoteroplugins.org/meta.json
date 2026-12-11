@@ -1,0 +1,8 @@
+{
+  "id": "source-finder@zoteroplugins.org",
+  "name": "Source Finder",
+  "description": "Select a reference in a PDF, or click a citation: Source Finder finds the paper it cites, adds it with a free PDF when there is one, and links it, so clicking [12] opens it.",
+  "homepage": "https://github.com/iliasbeshimov/zotero-source-finder",
+  "repoUrl": "https://github.com/iliasbeshimov/zotero-source-finder",
+  "updateUrl": "https://github.com/iliasbeshimov/zotero-source-finder/releases/latest/download/updates.json"
+}
