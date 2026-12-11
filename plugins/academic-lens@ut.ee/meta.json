@@ -1,0 +1,8 @@
+{
+  "id": "academic-lens@ut.ee",
+  "name": "Academic Lens",
+  "description": "Local AI research assistant for Zotero powered by Qwen",
+  "homepage": "https://github.com/wprimett/academic-lens-zotero",
+  "repoUrl": "https://github.com/wprimett/academic-lens-plugin",
+  "updateUrl": "https://raw.githubusercontent.com/wprimett/academic-lens-zotero/main/update.json"
+}
