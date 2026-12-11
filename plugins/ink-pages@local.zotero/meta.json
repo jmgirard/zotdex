@@ -1,0 +1,8 @@
+{
+  "id": "ink-pages@local.zotero",
+  "name": "页边手写 · Ink Pages",
+  "description": "在 Zotero 的 PDF 旁手写，使用平板在同一画布继续。",
+  "homepage": "https://github.com/zig-one/zotero-ink-pages",
+  "repoUrl": "https://github.com/zig-one/zotero-ink-pages",
+  "updateUrl": "https://github.com/zig-one/zotero-ink-pages/releases/latest/download/updates.json"
+}
