@@ -1,0 +1,8 @@
+{
+  "id": "reference-search@zotero.org",
+  "name": "Reference Search",
+  "description": "Double-click PDF references to open on web, right-click to add to Zotero",
+  "homepage": "https://github.com/seojihyuk26/reference-search-zotero",
+  "repoUrl": "https://github.com/seojihyuk26/reference-search-zotero",
+  "updateUrl": "https://raw.githubusercontent.com/seojihyuk26/reference-search-zotero/main/update.json"
+}
