@@ -1,0 +1,8 @@
+{
+  "id": "purplelink-zotero@purplelink.llc",
+  "name": "Purplelink Citation Gap",
+  "description": "Check a manuscript's citations for gaps directly from Zotero, using Purplelink's Citation Gap tool.",
+  "homepage": "https://purplelink.llc/tools/citation-gap/",
+  "repoUrl": "https://github.com/purplelink-llc/purplelink-zotero",
+  "updateUrl": "https://github.com/purplelink-llc/purplelink-zotero/releases/download/release/update.json"
+}
