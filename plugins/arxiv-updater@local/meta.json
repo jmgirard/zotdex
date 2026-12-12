@@ -1,0 +1,8 @@
+{
+  "id": "arxiv-updater@local",
+  "name": "arXiv Version Updater",
+  "description": "Automatically checks arXiv papers in Zotero for newer versions, downloads the latest PDF while preserving older versions, and updates publication dates.",
+  "homepage": "https://github.com/xmfbit/zotero-plugins/tree/main/zotero-arxiv-updater",
+  "repoUrl": "https://github.com/xmfbit/zotero-plugins",
+  "updateUrl": "https://raw.githubusercontent.com/xmfbit/zotero-plugins/main/zotero-arxiv-updater/updates.json"
+}
