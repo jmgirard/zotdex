@@ -1,0 +1,7 @@
+{
+  "id": "research-copilot@codex.dev",
+  "name": "Research Copilot for Zotero",
+  "description": "Zotero-native AI research copilot with command tags, page-aware PDF context, library search, notes, images, and OpenAI-compatible APIs.",
+  "repoUrl": "https://github.com/luckilygou86/research-copilot-zotero",
+  "updateUrl": "https://github.com/luckilygou86/research-copilot-zotero/releases/latest/download/research-copilot-updates.json"
+}
