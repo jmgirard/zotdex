@@ -1,0 +1,8 @@
+{
+  "id": "pdf-craft@pdfcraft.ai",
+  "name": "PDF Craft",
+  "description": "Translate PDFs while preserving layout, OCR scanned PDFs to EPUB or Markdown, and create bilingual academic editions directly inside Zotero.",
+  "homepage": "https://pdfcraft.ai/",
+  "repoUrl": "https://github.com/oomol-lab/zotero-pdf-craft",
+  "updateUrl": "https://raw.githubusercontent.com/oomol-lab/zotero-pdf-craft/main/update.json"
+}
