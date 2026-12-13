@@ -1,0 +1,8 @@
+{
+  "id": "simerge@toamano.github.io",
+  "name": "Zotero SI Merge",
+  "description": "Append supplementary-information PDFs to the main PDF in Zotero",
+  "homepage": "https://github.com/ToAmano/zotero-si-merge#readme",
+  "repoUrl": "https://github.com/ToAmano/zotero-si-merge",
+  "updateUrl": "https://github.com/ToAmano/zotero-si-merge/releases/download/release/update.json"
+}
