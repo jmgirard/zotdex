@@ -1,0 +1,7 @@
+{
+  "id": "preprint-updater@local",
+  "name": "Preprint Updater",
+  "description": "Detects preprints that have been published and migrates notes, tags and collections to the published version.",
+  "repoUrl": "https://github.com/Davtax/zotero-preprint-updater",
+  "updateUrl": "https://github.com/Davtax/zotero-preprint-updater/releases/latest/download/update.json"
+}
