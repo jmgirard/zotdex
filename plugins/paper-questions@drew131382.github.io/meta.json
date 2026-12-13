@@ -1,0 +1,8 @@
+{
+  "id": "paper-questions@drew131382.github.io",
+  "name": "问读 · Paper Questions",
+  "description": "Zotero 原生右侧边栏：全篇精炼中文概览、原生学术可视化图解、底部多轮追问论文、OpenAI 兼容 API 直连与本地 CLI 双模式支持。",
+  "homepage": "https://github.com/Drew131382/zotero-paper-questions",
+  "repoUrl": "https://github.com/Drew131382/zotero-paper-questions",
+  "updateUrl": "https://raw.githubusercontent.com/Drew131382/zotero-paper-questions/main/updates.json"
+}
