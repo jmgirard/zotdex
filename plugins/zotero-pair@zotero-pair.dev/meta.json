@@ -1,0 +1,8 @@
+{
+  "id": "zotero-pair@zotero-pair.dev",
+  "name": "Zotero Pair",
+  "description": "Pair any AI agent with Zotero — exposes reader state, annotations, and paper context via HTTP endpoints for AI coding assistants",
+  "homepage": "https://github.com/yuanjua/zotero-pair",
+  "repoUrl": "https://github.com/yuanjua/zotero-pair",
+  "updateUrl": "https://raw.githubusercontent.com/yuanjua/zotero-pair/main/addon/update.json"
+}
