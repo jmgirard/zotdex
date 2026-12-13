@@ -1,0 +1,7 @@
+{
+  "id": "paper-enricher@local.research",
+  "name": "论文摘要与全文补全",
+  "description": "预览并批量补齐空摘要、查找可用全文、引文网络、期刊指标、AI 简记、关键词与推荐。",
+  "repoUrl": "https://github.com/Encrypia/zotero-paper-enricher",
+  "updateUrl": "https://encrypia.github.io/zotero-paper-enricher/updates.json"
+}
