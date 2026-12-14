@@ -1,0 +1,8 @@
+{
+  "id": "copy-attachment-url@copy-url-dev-v2",
+  "name": "Copy Attachment URL",
+  "description": "Copy attachment file URLs to clipboard",
+  "homepage": "https://github.com/jianglinghan/Zotero-copy-attachment-url",
+  "repoUrl": "https://github.com/jianglinghan/Zotero-copy-attachment-url",
+  "updateUrl": "https://raw.githubusercontent.com/jianglinghan/Zotero-copy-attachment-url/main/src/update.json"
+}
