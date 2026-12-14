@@ -1,0 +1,8 @@
+{
+  "id": "animated-markups@kich.dev.br",
+  "name": "Animated Markups",
+  "description": "Six animated markups for PDF highlights: rainbow, wrong, right, I didn't understand, I love this and super duper important.",
+  "homepage": "https://github.com/tavmata/zotero-animated-markups",
+  "repoUrl": "https://github.com/tavmata/zotero-animated-markups",
+  "updateUrl": "https://raw.githubusercontent.com/tavmata/zotero-animated-markups/main/updates.json"
+}
