@@ -1,0 +1,7 @@
+{
+  "id": "kobo2zotero@zotero-plugin",
+  "name": "Kobo2Zotero",
+  "description": "Importe les surlignages d'une liseuse Kobo branchée en USB dans Zotero",
+  "repoUrl": "https://github.com/core-hn/KOBO2Zotero",
+  "updateUrl": "https://raw.githubusercontent.com/core-hn/KOBO2Zotero/main/update.json"
+}
