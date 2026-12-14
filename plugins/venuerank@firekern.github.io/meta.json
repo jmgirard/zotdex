@@ -1,0 +1,7 @@
+{
+  "id": "venuerank@firekern.github.io",
+  "name": "Venue Rank",
+  "description": "Shows the SCImago quartile of a journal and the CORE rank of a conference as a badge in Zotero's items list, from CSV files you load.",
+  "repoUrl": "https://github.com/firekern/venuerank",
+  "updateUrl": "https://github.com/firekern/venuerank/releases/latest/download/updates.json"
+}
