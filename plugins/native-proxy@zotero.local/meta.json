@@ -1,0 +1,7 @@
+{
+  "id": "native-proxy@zotero.local",
+  "name": "Zotero Native Proxy",
+  "description": "Configure HTTP/HTTPS/SOCKS5 network proxy directly in Zotero settings",
+  "repoUrl": "https://github.com/hsiaotung-tan/zotero-native-proxy",
+  "updateUrl": "https://raw.githubusercontent.com/hsiaotung-tan/zotero-native-proxy/master/updates.json"
+}
