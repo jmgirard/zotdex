@@ -1,0 +1,7 @@
+{
+  "id": "ask-gpt@paper-read-assist",
+  "name": "Ask GPT (paper-read-assist)",
+  "description": "Send selected PDF text, questions, and paper summaries to a ChatGPT tab via the companion Chrome extension.",
+  "repoUrl": "https://github.com/jyKim-97/paper-read-assist",
+  "updateUrl": "https://raw.githubusercontent.com/jyKim-97/paper-read-assist/main/updates.json"
+}
