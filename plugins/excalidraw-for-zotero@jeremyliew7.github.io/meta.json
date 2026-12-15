@@ -1,0 +1,8 @@
+{
+  "id": "excalidraw-for-zotero@jeremyliew7.github.io",
+  "name": "Excalidraw for Zotero",
+  "description": "Draw alongside PDFs and link Zotero annotations to Excalidraw canvases. 在 PDF 旁绘图，将批注与画布关联。",
+  "homepage": "https://github.com/jeremyliew7/Excalidraw-for-Zotero",
+  "repoUrl": "https://github.com/jeremyliew7/Excalidraw-for-Zotero",
+  "updateUrl": "https://github.com/jeremyliew7/Excalidraw-for-Zotero/releases/latest/download/updates.json"
+}
