@@ -1,0 +1,7 @@
+{
+  "id": "ai-sidebar@alswns.github.io",
+  "name": "Zotero AI Sidebar",
+  "description": "Use ChatGPT, Claude, Gemini, Perplexity, Copilot or a custom AI site in the Zotero reader sidebar. English / 한국어 / 中文, with a configurable toggle shortcut.",
+  "repoUrl": "https://github.com/alswns/zotero-ai-sidebar",
+  "updateUrl": "https://raw.githubusercontent.com/alswns/zotero-ai-sidebar/main/updates.json"
+}
