@@ -1,0 +1,8 @@
+{
+  "id": "zotero-audiocpp-reader@gulubao.github.io",
+  "name": "Zotero → audio.cpp Read Aloud",
+  "description": "Read the text selected in the Zotero reader aloud with a text-to-speech model served by a local audio.cpp server, streaming the audio as it is generated.",
+  "homepage": "https://github.com/gulubao/zotero-audiocpp-reader",
+  "repoUrl": "https://github.com/gulubao/zotero-audiocpp-reader",
+  "updateUrl": "https://github.com/gulubao/zotero-audiocpp-reader/releases/latest/download/update.json"
+}
