@@ -1,0 +1,8 @@
+{
+  "id": "zotero-translate@jerrysun-yong.github.io",
+  "name": "Zotero Translate",
+  "description": "把论文交给本机翻译服务，取回中文译文和双语对照 PDF。",
+  "homepage": "https://github.com/JeRrySun-Yong/zotero-translate",
+  "repoUrl": "https://github.com/JeRrySun-Yong/zotero-translate",
+  "updateUrl": "https://github.com/JeRrySun-Yong/zotero-translate/releases/latest/download/update.json"
+}
