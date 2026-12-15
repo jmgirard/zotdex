@@ -1,0 +1,8 @@
+{
+  "id": "renota@colin4k.github.io",
+  "name": "Renota",
+  "description": "Context-aware reading assistant for books in the Zotero reader: explain, analyze, challenge, translate and recap with chapter context, in-book search and your personal knowledge.",
+  "homepage": "https://www.werenota.com",
+  "repoUrl": "https://github.com/colin4k/renota-zotero",
+  "updateUrl": "https://www.werenota.com/downloads/renota-zotero-update.json"
+}
