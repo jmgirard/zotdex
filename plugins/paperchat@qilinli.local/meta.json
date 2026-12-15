@@ -1,0 +1,8 @@
+{
+  "id": "paperchat@qilinli.local",
+  "name": "PaperChat",
+  "description": "PaperChat: a clean AI sidebar for Zotero.",
+  "homepage": "https://github.com/Qilinn-Robotics/zotero-PaperChat",
+  "repoUrl": "https://github.com/Qilinn-Robotics/zotero-PaperChat",
+  "updateUrl": "https://github.com/Qilinn-Robotics/zotero-PaperChat/releases/download/release/update.json"
+}
