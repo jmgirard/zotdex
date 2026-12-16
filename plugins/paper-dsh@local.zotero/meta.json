@@ -1,0 +1,8 @@
+{
+  "id": "paper-dsh@local.zotero",
+  "name": "译页 | Zotero DSH Translate",
+  "description": "将英文 PDF 译成中文并归档到原条目. 需 Windows x64, 配套本地排版服务和 DeepSeek Harness 桌面插件.",
+  "homepage": "https://github.com/Recatcher27/zotero-dsh-translate",
+  "repoUrl": "https://github.com/Recatcher27/zotero-dsh-translate",
+  "updateUrl": "https://github.com/Recatcher27/zotero-dsh-translate/releases/latest/download/updates.json"
+}
