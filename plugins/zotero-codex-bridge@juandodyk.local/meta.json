@@ -1,0 +1,7 @@
+{
+  "id": "zotero-codex-bridge@juandodyk.local",
+  "name": "Zotero Codex Bridge",
+  "description": "Authenticated localhost bridge for efficient Codex access to Zotero Desktop.",
+  "repoUrl": "https://github.com/juandodyk/zotero-codex-bridge",
+  "updateUrl": "https://raw.githubusercontent.com/juandodyk/zotero-codex-bridge/main/updates.json"
+}
