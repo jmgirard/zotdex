@@ -1,0 +1,7 @@
+{
+  "id": "inplace-pdf-restorer@local.plugin",
+  "name": "In-Place PDF Restorer",
+  "description": "Restore missing open-access PDF attachments in-place while preserving annotations",
+  "repoUrl": "https://github.com/hsiaotung-tan/zotero-inplace-restore",
+  "updateUrl": "https://raw.githubusercontent.com/hsiaotung-tan/zotero-inplace-restore/master/updates.json"
+}
