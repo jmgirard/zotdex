@@ -1,0 +1,8 @@
+{
+  "id": "column-filters@burakadeveci.github.io",
+  "name": "Column Filters",
+  "description": "Excel-style filters in the column headers of the Zotero items list",
+  "homepage": "https://github.com/burakadeveci/zotero-column-filters#readme",
+  "repoUrl": "https://github.com/burakadeveci/zotero-column-filters",
+  "updateUrl": "https://github.com/burakadeveci/zotero-column-filters/releases/download/release/update.json"
+}
