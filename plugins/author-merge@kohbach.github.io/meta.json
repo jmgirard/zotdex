@@ -1,0 +1,8 @@
+{
+  "id": "author-merge@kohbach.github.io",
+  "name": "Author Merge",
+  "description": "Merges name variants of the same author (e.g. “A. P. Miller” and “Andreas Peter Miller”) into one spelling, so citation styles no longer treat them as different people.",
+  "homepage": "https://github.com/Kohbach/zotero-author-merge",
+  "repoUrl": "https://github.com/Kohbach/zotero-author-merge",
+  "updateUrl": "https://github.com/Kohbach/zotero-author-merge/releases/latest/download/updates.json"
+}
