@@ -1,0 +1,7 @@
+{
+  "id": "deepseek-in-zotero@dsh.local",
+  "name": "DeepSeek in Zotero",
+  "description": "在 Zotero 里用 DeepSeek 阅读文献：总结、方法、创新点、局限、翻译摘要与自定义提问。",
+  "repoUrl": "https://github.com/NANASSKY/deepseek-in-zotero",
+  "updateUrl": "https://github.com/NANASSKY/deepseek-in-zotero/releases/latest/download/updates.json"
+}
