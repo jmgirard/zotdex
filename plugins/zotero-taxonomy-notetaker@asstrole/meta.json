@@ -1,0 +1,8 @@
+{
+  "id": "zotero-taxonomy-notetaker@asstrole",
+  "name": "Taxonomy Note-Taker",
+  "description": "Keyboard-first semantic text colors, background highlights, and colored underlines for the Zotero note editor (Alt+1..9, floating swatch bar with Aa format menu & audio pronunciation, right-click menu), customizable note fonts, batch note re-styling, soft dark-mode default prose, and one-click Obsidian (ZotFlow) bridge.",
+  "homepage": "https://github.com/Asstrole/zotero-taxonomy-notetaker",
+  "repoUrl": "https://github.com/Asstrole/zotero-taxonomy-notetaker",
+  "updateUrl": "https://raw.githubusercontent.com/Asstrole/zotero-taxonomy-notetaker/main/update.json"
+}
