@@ -1,0 +1,8 @@
+{
+  "id": "zotero-taxonomy-constellation@asstrole",
+  "name": "Taxonomy Constellation",
+  "description": "Layer 3 cross-corpus epistemic synthesis for Zotero 7+: interactive OLED UV-Blacklight canvas, offline Swanson A-B-C bridges, Gap-to-Finding & Friction detectors, Serendipity Dice, Reviewer #2, Panoramic SVG/PDF Murals & Advisor Briefs.",
+  "homepage": "https://github.com/Asstrole/zotero-taxonomy-constellation",
+  "repoUrl": "https://github.com/Asstrole/zotero-taxonomy-constellation",
+  "updateUrl": "https://raw.githubusercontent.com/Asstrole/zotero-taxonomy-constellation/main/update.json"
+}
