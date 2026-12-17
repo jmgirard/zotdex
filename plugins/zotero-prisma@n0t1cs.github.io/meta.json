@@ -1,0 +1,8 @@
+{
+  "id": "zotero-prisma@n0t1cs.github.io",
+  "name": "PRISMA Review Pipeline",
+  "description": "Run a PRISMA 2020 systematic-review pipeline (identification, deduplication, title/abstract screening, full-text eligibility, flow diagram) on a Zotero library or collection.",
+  "homepage": "https://github.com/n0t1cs/zotero-prisma",
+  "repoUrl": "https://github.com/n0t1cs/zotero-prisma",
+  "updateUrl": "https://raw.githubusercontent.com/n0t1cs/zotero-prisma/main/update.json"
+}
