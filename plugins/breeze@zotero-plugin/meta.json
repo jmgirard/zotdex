@@ -1,0 +1,8 @@
+{
+  "id": "breeze@zotero-plugin",
+  "name": "Breeze",
+  "description": "Summarize your research interests and filter RSS feed articles by relevance",
+  "homepage": "https://github.com/zeyu42/breeze",
+  "repoUrl": "https://github.com/zeyu42/breeze",
+  "updateUrl": "https://raw.githubusercontent.com/zeyu42/breeze/main/updates.json"
+}
