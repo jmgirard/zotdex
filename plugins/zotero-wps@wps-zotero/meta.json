@@ -1,0 +1,7 @@
+{
+  "id": "zotero-wps@wps-zotero",
+  "name": "Zotero WPS Bridge",
+  "description": "Use Zotero citations and bibliographies in WPS Writer",
+  "repoUrl": "https://github.com/ckern-cn/zotero-wps-bridge",
+  "updateUrl": "https://zw.ckern.cn/updates.json"
+}
