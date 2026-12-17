@@ -1,0 +1,7 @@
+{
+  "id": "immersive-pdf@local.polygen",
+  "name": "沉浸式阅读 · Immersive PDF",
+  "description": "PDF 中按 F11 切换，指针移到顶部显示工具栏。支持双栏对照。",
+  "repoUrl": "https://github.com/SakuraLoveForever/zotero-immersive-pdf",
+  "updateUrl": "https://raw.githubusercontent.com/SakuraLoveForever/zotero-immersive-pdf/main/updates.json"
+}
