@@ -1,0 +1,8 @@
+{
+  "id": "interactive-html-viewer@loveychen.github.io",
+  "name": "Interactive HTML Viewer",
+  "description": "Open local HTML attachments inside a Zotero tab with full JavaScript, SVG interactivity, find-in-page, zoom, reload, and one-click switch back to the native reader.",
+  "homepage": "https://github.com/loveychen/zotero-interactive-html-viewer",
+  "repoUrl": "https://github.com/loveychen/zotero-interactive-html-viewer",
+  "updateUrl": "https://github.com/loveychen/zotero-interactive-html-viewer/releases/latest/download/update.json"
+}
