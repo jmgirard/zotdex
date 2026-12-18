@@ -1,0 +1,8 @@
+{
+  "id": "pdf-translator@hermeneuein.app",
+  "name": "PDF Translator Bridge for Zotero",
+  "description": "Lightweight Zotero bridge that opens PDFs directly in PDF Translator for macOS and Windows for sentence-aligned bilingual reading and translation.",
+  "homepage": "https://github.com/FlaxXTT/PDF-Translator-macOS",
+  "repoUrl": "https://github.com/FlaxXTT/PDF-Translator-macOS",
+  "updateUrl": "https://raw.githubusercontent.com/FlaxXTT/PDF-Translator-macOS/main/zotero-plugin/updates.json"
+}
