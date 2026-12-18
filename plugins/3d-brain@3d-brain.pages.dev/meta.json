@@ -1,0 +1,8 @@
+{
+  "id": "3d-brain@3d-brain.pages.dev",
+  "name": "3D_brain for Zotero",
+  "description": "Highlight MNI152/stereotaxic coordinates, fMRI tables, or brain regions in Zotero PDFs to inspect them in interactive 3D (10 human gray/white-matter atlases + Mouse Allen CCFv3 & Macaque NMT v2.1), sync live region/Yeo 7 notes with PDF page links, and follow Zotero Light/Dark themes.",
+  "homepage": "https://sonia1maslova.github.io/3D-brain/",
+  "repoUrl": "https://github.com/sonia1maslova/3D-brain",
+  "updateUrl": "https://sonia1maslova.github.io/3D-brain/downloads/zotero-updates.json"
+}
