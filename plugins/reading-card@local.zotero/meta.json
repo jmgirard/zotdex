@@ -1,0 +1,8 @@
+{
+  "id": "reading-card@local.zotero",
+  "name": "读论文提问卡 · Reading Card",
+  "description": "三遍读懂一篇论文：问对问题，看穿它是怎么拼出来的，再接到你自己的研究上。",
+  "homepage": "https://github.com/Francis-Zxp/zotero-reading-card",
+  "repoUrl": "https://github.com/Francis-Zxp/zotero-reading-card",
+  "updateUrl": "https://raw.githubusercontent.com/Francis-Zxp/zotero-reading-card/main/release/update.json"
+}
