@@ -1,0 +1,8 @@
+{
+  "id": "quote-card@jdsk.local",
+  "name": "Z·Card",
+  "description": "将 Zotero PDF 中的选区和划线生成可分享的高清卡片。",
+  "homepage": "https://github.com/DavidZilbert/zotero-quote-card",
+  "repoUrl": "https://github.com/DavidZilbert/zotero-quote-card",
+  "updateUrl": "https://raw.githubusercontent.com/DavidZilbert/zotero-quote-card/main/update.json"
+}
