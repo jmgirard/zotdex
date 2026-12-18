@@ -1,0 +1,8 @@
+{
+  "id": "zotero-local-llm-qa@giserlp.github.io",
+  "name": "Local LLM Q&A for Zotero",
+  "description": "Zotero 7-10 sidebar AI Q&A, live selection explanation, and academic translation powered by local Ollama models.",
+  "homepage": "https://github.com/GISERlp/zotero-local-llm-qa",
+  "repoUrl": "https://github.com/GISERlp/zotero-local-llm-qa",
+  "updateUrl": "https://github.com/GISERlp/zotero-local-llm-qa/releases/latest/download/updates.json"
+}
