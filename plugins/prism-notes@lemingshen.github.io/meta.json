@@ -1,0 +1,8 @@
+{
+  "id": "prism-notes@lemingshen.github.io",
+  "name": "Prism Notes",
+  "description": "Enhanced Markdown note editor, template pool, Typora-style standalone window, and PDF annotation linking for Zotero.",
+  "homepage": "https://lemingshen.github.io/Prism-Notes/",
+  "repoUrl": "https://github.com/lemingshen/Prism-Notes",
+  "updateUrl": "https://github.com/lemingshen/Prism-Notes/releases/download/release/update.json"
+}
