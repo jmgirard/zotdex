@@ -1,0 +1,8 @@
+{
+  "id": "highlight-copy@rldavis.local",
+  "name": "Highlight Copy",
+  "description": "Copy PDF highlights and underlines as plain text or with a Zotero citation.",
+  "homepage": "https://github.com/richarddavis/zotero-highlight-copy",
+  "repoUrl": "https://github.com/richarddavis/zotero-highlight-copy",
+  "updateUrl": "https://github.com/richarddavis/zotero-highlight-copy/releases/latest/download/updates.json"
+}
