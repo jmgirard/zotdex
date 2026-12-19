@@ -1,0 +1,7 @@
+{
+  "id": "zotero-preflight@mahdi-shafiei.github.io",
+  "name": "Preflight for Zotero",
+  "description": "Preview-first Zotero library hygiene for OpenAlex metadata refresh, duplicate reconciliation, PDF cleanup, tags, citation keys, and large-library safety.",
+  "repoUrl": "https://github.com/mahdi-shafiei/zotero-preflight",
+  "updateUrl": "https://github.com/mahdi-shafiei/zotero-preflight/releases/latest/download/update.json"
+}
