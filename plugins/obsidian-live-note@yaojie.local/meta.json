@@ -1,0 +1,8 @@
+{
+  "id": "obsidian-live-note@yaojie.local",
+  "name": "Obsidian Live Note",
+  "description": "Use Obsidian-style editing in native Zotero Notes and export child notes with a compatible Zotero Integration template.",
+  "homepage": "https://github.com/yaojie-shen/zotero-obsidian-live-note",
+  "repoUrl": "https://github.com/yaojie-shen/zotero-obsidian-live-note",
+  "updateUrl": "https://github.com/yaojie-shen/zotero-obsidian-live-note/releases/latest/download/update.json"
+}
