@@ -1,0 +1,7 @@
+{
+  "id": "research-agent@zra.local",
+  "name": "Agent for Research",
+  "description": "Research inside Zotero with automatic local runtime setup for Apple Silicon and Windows x64.",
+  "repoUrl": "https://github.com/ZakeryZhu/Agent-for-Research",
+  "updateUrl": "https://github.com/ZakeryZhu/Agent-for-Research/releases/latest/download/updates.json"
+}
