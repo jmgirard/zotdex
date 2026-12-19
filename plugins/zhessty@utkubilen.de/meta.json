@@ -1,0 +1,8 @@
+{
+  "id": "zhessty@utkubilen.de",
+  "name": "Zhessty",
+  "description": "Chess diagrams in Zotero PDFs: investigate on a legal board with branches and comments, in a large workspace, with live local Stockfish analysis and move grades.",
+  "homepage": "https://github.com/UtkuBilenDemir/zhessty",
+  "repoUrl": "https://github.com/UtkuBilenDemir/zhessty",
+  "updateUrl": "https://github.com/UtkuBilenDemir/zhessty/releases/latest/download/updates.json"
+}
