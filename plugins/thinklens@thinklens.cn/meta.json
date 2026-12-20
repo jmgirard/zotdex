@@ -1,0 +1,8 @@
+{
+  "id": "thinklens@thinklens.cn",
+  "name": "ThinkLens for Zotero",
+  "description": "在 Zotero 阅读器中按页对照翻译、划词解释，连接 ThinkLens 精读论文并同步知识卡片与批注。",
+  "homepage": "https://www.thinklens.cn",
+  "repoUrl": "https://github.com/yangkaiHandsome/zotero_thinklens",
+  "updateUrl": "https://github.com/yangkaiHandsome/zotero_thinklens/releases/latest/download/update.json"
+}
