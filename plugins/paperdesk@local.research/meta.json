@@ -1,0 +1,8 @@
+{
+  "id": "paperdesk@local.research",
+  "name": "研读 · PaperDesk for Zotero",
+  "description": "在 PDF 侧栏选模型、看图、按页查证，保存到 Obsidian，或直接制作可编辑的学术 PPT。",
+  "homepage": "https://github.com/Geezer565/zotero-paperdesk",
+  "repoUrl": "https://github.com/Geezer565/zotero-paperdesk",
+  "updateUrl": "https://github.com/Geezer565/zotero-paperdesk/releases/latest/download/updates.json"
+}
