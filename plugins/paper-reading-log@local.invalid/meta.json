@@ -1,0 +1,7 @@
+{
+  "id": "paper-reading-log@local.invalid",
+  "name": "Notero · 论文阅读记录",
+  "description": "在 Zotero 论文右侧查看和编辑阅读笔记，并打开本机网页总览。",
+  "repoUrl": "https://github.com/D2Simon/Notero",
+  "updateUrl": "https://raw.githubusercontent.com/D2Simon/Notero/main/updates.json"
+}
