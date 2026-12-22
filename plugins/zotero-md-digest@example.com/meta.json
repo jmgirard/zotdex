@@ -1,0 +1,8 @@
+{
+  "id": "zotero-md-digest@example.com",
+  "name": "MD Digest — 文献章节要点",
+  "description": "为文献 PDF 生成按章节整理要点的 Markdown 文件。支持离线本地抽取（可选免费在线机翻为中文），也支持任意 OpenAI 兼容的大模型接口。",
+  "homepage": "https://github.com/hen1ey/zotero-md-digest",
+  "repoUrl": "https://github.com/hen1ey/zotero-md-digest",
+  "updateUrl": "https://raw.githubusercontent.com/hen1ey/zotero-md-digest/main/updates.json"
+}
