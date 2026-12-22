@@ -1,0 +1,7 @@
+{
+  "id": "typepapers@typepapers.local",
+  "name": "Type Papers",
+  "description": "Practice academic writing sentence by sentence from local PDFs.",
+  "repoUrl": "https://github.com/Dagwbl/typepapers",
+  "updateUrl": "https://github.com/Dagwbl/typepapers/releases/latest/download/updates.json"
+}
