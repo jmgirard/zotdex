@@ -1,0 +1,8 @@
+{
+  "id": "facettags@zotero-extensions.local",
+  "name": "FacetTags",
+  "description": "Learn terms from your Zotero library offline, suggest categories and color-code tags by role. Edit in Info and click tags to filter.",
+  "homepage": "https://github.com/shengf314/FacetTags",
+  "repoUrl": "https://github.com/shengf314/FacetTags",
+  "updateUrl": "https://github.com/shengf314/FacetTags/releases/latest/download/updates.json"
+}
