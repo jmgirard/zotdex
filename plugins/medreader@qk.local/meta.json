@@ -1,0 +1,8 @@
+{
+  "id": "medreader@qk.local",
+  "name": "MedReader · PubMed 订阅",
+  "description": "在 Zotero 中浏览 PubMed 订阅的完整标题和影响因子，点开双语摘要并记录阅读进度，可选跨电脑同步。",
+  "homepage": "https://github.com/huhua113/zotero-medreader",
+  "repoUrl": "https://github.com/huhua113/zotero-medreader",
+  "updateUrl": "https://raw.githubusercontent.com/huhua113/zotero-medreader/main/updates.json"
+}
