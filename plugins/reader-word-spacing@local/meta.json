@@ -1,0 +1,8 @@
+{
+  "id": "reader-word-spacing@local",
+  "name": "Reader Word Spacing",
+  "description": "Restore missing visual spaces in Zotero PDF Reading Mode using gaps in the original PDF text layer.",
+  "homepage": "https://github.com/holamochi/awesome-zotero-plugin/tree/main/plugins/reader-word-spacing",
+  "repoUrl": "https://github.com/holamochi/awesome-zotero-plugin",
+  "updateUrl": "https://raw.githubusercontent.com/holamochi/awesome-zotero-plugin/main/updates/reader-word-spacing.json"
+}
