@@ -1,0 +1,8 @@
+{
+  "id": "yomitan@ilyankin.github.io",
+  "name": "Yomitan for Zotero",
+  "description": "Unofficial Zotero port of the Yomitan popup dictionary for PDF, EPUB, and snapshot readers.",
+  "homepage": "https://github.com/ilyankin/zotero-yomitan",
+  "repoUrl": "https://github.com/ilyankin/zotero-yomitan",
+  "updateUrl": "https://raw.githubusercontent.com/ilyankin/zotero-yomitan/main/updates-beta.json"
+}
