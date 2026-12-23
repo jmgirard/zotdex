@@ -1,0 +1,7 @@
+{
+  "id": "gloss@gloss.local",
+  "name": "Gloss",
+  "description": "笺注：独立演进的 Zotero 论文精读辅助插件——引导注意力的文章脉络、划词 / 框图提问、结构化批注",
+  "repoUrl": "https://github.com/int2t05/zotero-gloss",
+  "updateUrl": "https://github.com/int2t05/zotero-gloss/releases/latest/download/updates.json"
+}
