@@ -1,0 +1,8 @@
+{
+  "id": "paperlize@paperlize.cn",
+  "name": "Paperlize",
+  "description": "在 Zotero 里边读边问，回答标出原文页码，点击回到原文核对。",
+  "homepage": "https://paperlize.cn",
+  "repoUrl": "https://github.com/paperlize/paperlize-zotero",
+  "updateUrl": "https://paperlize.cn/download/update.json"
+}
