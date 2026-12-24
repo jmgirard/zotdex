@@ -1,0 +1,7 @@
+{
+  "id": "knowledge@papersearch.local",
+  "name": "PaperSearch Knowledge Base",
+  "description": "Build a local, editable evidence gallery for a Zotero collection or library.",
+  "repoUrl": "https://github.com/Yogi01X/papersearch-kb",
+  "updateUrl": "https://raw.githubusercontent.com/Yogi01X/papersearch-kb/main/updates.json"
+}
