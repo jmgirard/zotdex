@@ -1,0 +1,8 @@
+{
+  "id": "zotero@hypepaper.app",
+  "name": "HypePaper: paper summary and code",
+  "description": "For an arXiv paper in your library: what it does in one sentence, its code, and a link to its full analysis on HypePaper.",
+  "homepage": "https://hypepaper.app/?utm_source=zotero&utm_medium=plugin&utm_campaign=zotero-plugin",
+  "repoUrl": "https://github.com/ca1773130n/hypepaper-zotero",
+  "updateUrl": "https://raw.githubusercontent.com/ca1773130n/hypepaper-zotero/main/updates.json"
+}
