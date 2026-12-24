@@ -1,0 +1,7 @@
+{
+  "id": "folio@folio.local",
+  "name": "Folio",
+  "description": "Read the argument. AI and manual semantic highlights with margin labels.",
+  "repoUrl": "https://github.com/panhh0804/folio-zotero",
+  "updateUrl": "https://github.com/panhh0804/folio-zotero/releases/latest/download/updates.json"
+}
