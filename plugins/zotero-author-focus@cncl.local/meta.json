@@ -1,0 +1,8 @@
+{
+  "id": "zotero-author-focus@cncl.local",
+  "name": "Zotero BiblioLens",
+  "description": "Author networks, library insights and exact author paper filtering for Zotero. An independent fork of Zotero Bibliometero.",
+  "homepage": "https://github.com/niukai10/zotero-bibliolens#readme",
+  "repoUrl": "https://github.com/niukai10/zotero-bibliolens",
+  "updateUrl": "https://github.com/niukai10/zotero-bibliolens/releases/download/release/update.json"
+}
