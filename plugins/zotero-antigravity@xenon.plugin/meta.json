@@ -1,0 +1,8 @@
+{
+  "id": "zotero-antigravity@xenon.plugin",
+  "name": "Zotero Antigravity",
+  "description": "Antigravity-style AI paper Q&A sidebar for Zotero 7–10 with switchable local agy bridge and direct API modes.",
+  "homepage": "https://github.com/ZYXenon/zotero-antigravity-plugin",
+  "repoUrl": "https://github.com/ZYXenon/zotero-antigravity-plugin",
+  "updateUrl": "https://raw.githubusercontent.com/ZYXenon/zotero-antigravity-plugin/main/updates.json"
+}
