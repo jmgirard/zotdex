@@ -1,0 +1,8 @@
+{
+  "id": "full-text-browser@ali.mk",
+  "name": "Full Text in Browser",
+  "description": "Open failed Find Full Text results in your browser and attach a matching PDF to the original item.",
+  "homepage": "https://github.com/horotat/zotero-full-text-in-browser",
+  "repoUrl": "https://github.com/horotat/zotero-full-text-in-browser",
+  "updateUrl": "https://github.com/horotat/zotero-full-text-in-browser/releases/latest/download/updates.json"
+}
