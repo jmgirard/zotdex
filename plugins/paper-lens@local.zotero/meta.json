@@ -1,0 +1,8 @@
+{
+  "id": "paper-lens@local.zotero",
+  "name": "PaperRove",
+  "description": "文献精读、引用核对、笔记与本地知识库 | Explore papers. Connect ideas.",
+  "homepage": "https://github.com/Haizhou-Xu/PaperRove",
+  "repoUrl": "https://github.com/Haizhou-Xu/PaperRove",
+  "updateUrl": "https://github.com/Haizhou-Xu/PaperRove/releases/latest/download/updates.json"
+}
