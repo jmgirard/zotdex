@@ -1,0 +1,8 @@
+{
+  "id": "zotelier@git-jiwon.github.io",
+  "name": "Zotelier",
+  "description": "A research workbench for Zotero: columns for the impact factor, institutions, citations and reading time, a panel for the library, and an assistant beside the PDF. Made from Style Custom by Jae Yoon Sung (MIT).",
+  "homepage": "https://github.com/git-jiwon/zotero-plugins",
+  "repoUrl": "https://github.com/git-jiwon/zotero-plugins",
+  "updateUrl": "https://raw.githubusercontent.com/git-jiwon/zotero-plugins/main/updates/zotelier.json"
+}
