@@ -1,0 +1,8 @@
+{
+  "id": "endnote-date-fixer@samuelmok.cc",
+  "name": "EndNote Date Fixer",
+  "description": "After an EndNote XML import, this tool corrects the 'Date Added' and 'Date Modified' fields from data stored in notes.",
+  "homepage": "https://github.com/utsmok/endnote-date-fixer",
+  "repoUrl": "https://github.com/utsmok/endnote-date-fixer",
+  "updateUrl": "https://raw.githubusercontent.com/utsmok/endnote-date-fixer/main/updates.json"
+}
