@@ -1,0 +1,8 @@
+{
+  "id": "instantcite@sorin.hostiuc",
+  "name": "Zotero Instant Cite",
+  "description": "Search + Add + Cite academic papers without leaving Zotero",
+  "homepage": "https://github.com/sorinhostiuc/zotero-instant-cite",
+  "repoUrl": "https://github.com/sorinhostiuc/zotero-instant-cite",
+  "updateUrl": "https://github.com/sorinhostiuc/zotero-instant-cite/releases/latest/download/update.json"
+}
