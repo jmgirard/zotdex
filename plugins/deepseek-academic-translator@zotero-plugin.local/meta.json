@@ -1,0 +1,8 @@
+{
+  "id": "deepseek-academic-translator@zotero-plugin.local",
+  "name": "DeepSeek Academic Translator",
+  "description": "一个面向 Zotero 10 的 PDF 翻译插件，能够基于 DeepSeek API 实现页面尺度保持的 PDF 全文翻译",
+  "homepage": "https://github.com/syms-L/zotero-deepseek-translator#readme",
+  "repoUrl": "https://github.com/syms-L/zotero-deepseek-translator",
+  "updateUrl": "https://github.com/syms-L/zotero-deepseek-translator/releases/download/release/update.json"
+}
