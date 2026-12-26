@@ -1,0 +1,8 @@
+{
+  "id": "listening4reading@local",
+  "name": "Zotero EchoRead",
+  "description": "Listen to PDFs with synced translations. Select text to look up words or explore sentence structure.",
+  "homepage": "https://github.com/pasiooooo/zotero-echoRead",
+  "repoUrl": "https://github.com/pasiooooo/zotero-echoRead",
+  "updateUrl": "https://raw.githubusercontent.com/pasiooooo/zotero-echoRead/main/updates.json"
+}
