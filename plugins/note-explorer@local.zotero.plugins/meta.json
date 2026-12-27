@@ -1,0 +1,7 @@
+{
+  "id": "note-explorer@local.zotero.plugins",
+  "name": "Note Explorer",
+  "description": "Search and write notes from a single field, in the manner of Notational Velocity.",
+  "repoUrl": "https://github.com/theochass/ZoteroNoteExplorer",
+  "updateUrl": "https://github.com/theochass/ZoteroNoteExplorer/releases/latest/download/updates.json"
+}
