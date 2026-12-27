@@ -1,0 +1,7 @@
+{
+  "id": "streamline-highlight-popup@sondre.local",
+  "name": "Streamline Highlight Popup",
+  "description": "Merges colour and style into a single click in Zotero’s text selection popup: one row of colours for highlights and one for underlines. Settings in English and Norwegian.",
+  "repoUrl": "https://github.com/sstraume97/zotero-highlight-popup-ui-plugin",
+  "updateUrl": "https://github.com/sstraume97/zotero-highlight-popup-ui-plugin/releases/latest/download/updates.json"
+}
