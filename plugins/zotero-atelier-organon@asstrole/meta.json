@@ -1,0 +1,8 @@
+{
+  "id": "zotero-atelier-organon@asstrole",
+  "name": "Atelier Organon",
+  "description": "Multi-model AI workbench, CLI agent router, Visual Blueprint Studio, and source-grounded Zotero research assistant with clickable page links and non-destructive note write-back for Zotero 7–11.",
+  "homepage": "https://github.com/Asstrole/zotero-atelier-organon",
+  "repoUrl": "https://github.com/Asstrole/zotero-atelier-organon",
+  "updateUrl": "https://raw.githubusercontent.com/Asstrole/zotero-atelier-organon/main/update.json"
+}
