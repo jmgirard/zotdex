@@ -1,0 +1,7 @@
+{
+  "id": "epub-layout@local.zotero.plugins",
+  "name": "EPUB Layout",
+  "description": "Margins, column spacing, line width and paragraph spacing for EPUBs in Zotero's reader.",
+  "repoUrl": "https://github.com/theochass/ZoteroEpubLayout",
+  "updateUrl": "https://github.com/theochass/ZoteroEpubLayout/releases/latest/download/updates.json"
+}
