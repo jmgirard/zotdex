@@ -1,0 +1,7 @@
+{
+  "id": "ink-rescue@martin-rosende.github.io",
+  "name": "Ink Rescue",
+  "description": "Preview PDF pen strokes and turn supported marks into editable Zotero annotations on a separate copy.",
+  "repoUrl": "https://github.com/martin-rosende/ink-rescue",
+  "updateUrl": "https://raw.githubusercontent.com/martin-rosende/ink-rescue/main/updates.json"
+}
