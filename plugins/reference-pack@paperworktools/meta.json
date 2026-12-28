@@ -1,0 +1,8 @@
+{
+  "id": "reference-pack@paperworktools",
+  "name": "Reference Pack for Zotero",
+  "description": "Numbered copies and one merged PDF of the sources you cite. Not affiliated with Zotero.",
+  "homepage": "https://github.com/ahulax/reference-pack",
+  "repoUrl": "https://github.com/ahulax/reference-pack",
+  "updateUrl": "https://github.com/ahulax/reference-pack/releases/latest/download/update.json"
+}
