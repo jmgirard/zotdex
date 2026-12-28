@@ -1,0 +1,8 @@
+{
+  "id": "fridica-scholar@chengcli.github.io",
+  "name": "Fridica Scholar",
+  "description": "Link Zotero papers, review suggested authorships and explore publication histories.",
+  "homepage": "https://github.com/chengcli/fridica-scholar",
+  "repoUrl": "https://github.com/chengcli/fridica-scholar",
+  "updateUrl": "https://raw.githubusercontent.com/chengcli/fridica-scholar/main/plugins/zotero/updates.json"
+}
