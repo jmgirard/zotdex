@@ -1,0 +1,7 @@
+{
+  "id": "papercrow@local.research",
+  "name": "PaperCrow · 纸鸦",
+  "description": "在 Zotero 里翻回原文，与不同的 Agent 共用本机书架。Windows x64。",
+  "repoUrl": "https://github.com/SekiroYoumu/PaperCrow",
+  "updateUrl": "https://raw.githubusercontent.com/SekiroYoumu/PaperCrow/main/updates.json"
+}
