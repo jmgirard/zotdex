@@ -1,0 +1,8 @@
+{
+  "id": "zotero-evidence-loom@asstrole",
+  "name": "Evidence Loom",
+  "description": "Visual manuscript outliner, Auto-Weave evidence matrix, Epistemic Readiness & N_eff diversity meters, zero-CLI pure-JS Word .docx / LaTeX / Quarto / Typst compiler with live Zotero citation fields, Pre-Submission Gate, and R&R Rebuttal Studio for Zotero 7–11.",
+  "homepage": "https://github.com/Asstrole/zotero-evidence-loom",
+  "repoUrl": "https://github.com/Asstrole/zotero-evidence-loom",
+  "updateUrl": "https://raw.githubusercontent.com/Asstrole/zotero-evidence-loom/main/update.json"
+}
