@@ -1,0 +1,8 @@
+{
+  "id": "zotero-qualitative-studio@asstrole",
+  "name": "Qualitative Studio",
+  "description": "Hierarchical CAQDAS codebook tree, dry-run code refactoring, waveform-synced media & transcript coding, Empirical × Literature Triangulation, local IRB Pseudonym Shield, and offline REFI-QDA (.qdpx / .qdc) exchange for Zotero 7–11.",
+  "homepage": "https://github.com/Asstrole/zotero-qualitative-studio",
+  "repoUrl": "https://github.com/Asstrole/zotero-qualitative-studio",
+  "updateUrl": "https://raw.githubusercontent.com/Asstrole/zotero-qualitative-studio/main/update.json"
+}
