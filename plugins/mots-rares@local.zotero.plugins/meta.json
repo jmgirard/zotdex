@@ -1,0 +1,7 @@
+{
+  "id": "mots-rares@local.zotero.plugins",
+  "name": "ZotMots",
+  "description": "Extrait les mots rares et érudits d'un livre français (ePub ou PDF) dans une note : définition, phrase d'origine et page.",
+  "repoUrl": "https://github.com/theogonie/ZotMots",
+  "updateUrl": "https://github.com/theochass/ZotMots/releases/latest/download/updates.json"
+}
