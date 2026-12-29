@@ -1,0 +1,8 @@
+{
+  "id": "euro-office-bridge@berlinstold.github.io",
+  "name": "Euro-Office Bridge",
+  "description": "Connects Zotero to the Zotero plugin in Euro-Office, just like the Word plugin.",
+  "homepage": "https://github.com/berlinstold/euro-office-zotero-plugin",
+  "repoUrl": "https://github.com/berlinstold/euro-office-zotero-plugin",
+  "updateUrl": "https://raw.githubusercontent.com/berlinstold/euro-office-zotero-plugin/main/zotero-bridge/updates.json"
+}
