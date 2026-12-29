@@ -1,0 +1,8 @@
+{
+  "id": "zotero-bridge@local.invalid",
+  "name": "文库桥 · Zotero Bridge",
+  "description": "Mac 主主机驱动的全终端 Zotero 中枢：零空间 WebDAV + Tailscale HTTPS、APFS 零空间入库、AI4Paper 双语/汉英译文护航、断链智能找回、离线扫码配对与 10 款插件偏好同步。",
+  "homepage": "https://github.com/PengyuLaider/Zotero-Bridge",
+  "repoUrl": "https://github.com/PengyuLaider/Zotero-Bridge",
+  "updateUrl": "https://raw.githubusercontent.com/PengyuLaider/Zotero-Bridge/main/update.json"
+}
