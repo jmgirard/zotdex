@@ -1,0 +1,7 @@
+{
+  "id": "flashcards@local.zotero.plugins",
+  "name": "ZotVocab",
+  "description": "Review the dictionary entries of a library as flashcards, with spaced repetition.",
+  "repoUrl": "https://github.com/theogonie/ZotVocab",
+  "updateUrl": "https://github.com/theochass/ZotVocab/releases/latest/download/updates.json"
+}
