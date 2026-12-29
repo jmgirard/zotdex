@@ -1,0 +1,7 @@
+{
+  "id": "research-atlas@local",
+  "name": "Research Atlas",
+  "description": "Opens a graph of the papers most related to the selected item, with links to each of them.",
+  "repoUrl": "https://github.com/soheilsa-dev/research-atlas",
+  "updateUrl": "https://raw.githubusercontent.com/soheilsa-dev/research-atlas/main/update.json"
+}
