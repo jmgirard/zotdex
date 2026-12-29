@@ -1,0 +1,8 @@
+{
+  "id": "smart-collections@loveychen.github.io",
+  "name": "Zotero Smart Collections",
+  "description": "Automatic smart collection recommendation and filing for Zotero powered by dual-channel bilingual BM25 and OpenAI-compatible LLMs.",
+  "homepage": "https://github.com/loveychen/zotero-smart-collections",
+  "repoUrl": "https://github.com/loveychen/zotero-smart-collections",
+  "updateUrl": "https://github.com/loveychen/zotero-smart-collections/releases/latest/download/update.json"
+}
