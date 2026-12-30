@@ -1,0 +1,8 @@
+{
+  "id": "zotero-library-sentinel@asstrole",
+  "name": "Library Sentinel",
+  "description": "Offline APA 7 sentence-case linter, tag case-collision merger, PDF filename linter, duplicate & missing-PDF auditor, preprint upgrade assistant, and Citation Chaser for Zotero 7–11.",
+  "homepage": "https://github.com/Asstrole/zotero-library-sentinel",
+  "repoUrl": "https://github.com/Asstrole/zotero-library-sentinel",
+  "updateUrl": "https://raw.githubusercontent.com/Asstrole/zotero-library-sentinel/main/update.json"
+}
