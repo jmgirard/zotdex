@@ -1,0 +1,8 @@
+{
+  "id": "paper-ielts-reader@fsi17.github.io",
+  "name": "Paper IELTS Reader",
+  "description": "Transform any Zotero PDF paper into an all-English IELTS Computer-Delivered dual-pane reading comprehension & constructive-improvement exam with live LLM API grading, multi-turn follow-up discussion, and one-click A4 PDF report attachment directly to the Zotero item.",
+  "homepage": "https://github.com/fsi17/zotero-paper-ielts-reader",
+  "repoUrl": "https://github.com/fsi17/zotero-paper-ielts-reader",
+  "updateUrl": "https://raw.githubusercontent.com/fsi17/zotero-paper-ielts-reader/main/update.json"
+}
