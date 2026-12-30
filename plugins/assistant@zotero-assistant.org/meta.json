@@ -1,0 +1,8 @@
+{
+  "id": "assistant@zotero-assistant.org",
+  "name": "Zotero Assistant",
+  "description": "Zotero 7–11 全能本地科研工作台：期刊指标、多智能体精读、双语 PDF、去重/OA/撤稿体检、24套 Obsidian 模板与一键导出 Word/LaTeX",
+  "homepage": "https://za.hesperosai.com",
+  "repoUrl": "https://github.com/hesperos-lab/zotero-assistant",
+  "updateUrl": "https://github.com/hesperos-lab/zotero-assistant/releases/latest/download/updates.json"
+}
