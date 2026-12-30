@@ -1,0 +1,8 @@
+{
+  "id": "zotero-citation-provenance@asstrole",
+  "name": "Citation Provenance Auditor",
+  "description": "Layer 4 verbatim quote accuracy, page-locator verification, offline Zotero.Retractions watch, opt-in Crossref & OpenAlex retraction/preprint shield, and standalone OLED audit certificates for Zotero 7–11.",
+  "homepage": "https://github.com/Asstrole/zotero-citation-provenance",
+  "repoUrl": "https://github.com/Asstrole/zotero-citation-provenance",
+  "updateUrl": "https://raw.githubusercontent.com/Asstrole/zotero-citation-provenance/main/update.json"
+}
