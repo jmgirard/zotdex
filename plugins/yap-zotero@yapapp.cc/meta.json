@@ -1,0 +1,8 @@
+{
+  "id": "yap-zotero@yapapp.cc",
+  "name": "Yap Voice Dictation for Zotero",
+  "description": "Speech to text for Zotero notes on your own computer: recorded interviews and lectures into notes under their paper, and dictation on Windows and Linux. Whisper, no API key, no upload.",
+  "homepage": "https://yapapp.cc/zotero",
+  "repoUrl": "https://github.com/founden-bot/yap-zotero",
+  "updateUrl": "https://github.com/founden-bot/yap-zotero/releases/latest/download/update.json"
+}
