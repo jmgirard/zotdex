@@ -1,0 +1,8 @@
+{
+  "id": "zot-measure@acgsci.github.io",
+  "name": "ZotMeasure",
+  "description": "Calibrate figures and measure plots, curves, and distances directly in Zotero's PDF reader. 100% offline with CSV, Markdown, JSON, and SVG export.",
+  "homepage": "https://github.com/acgsci/zot-measure",
+  "repoUrl": "https://github.com/acgsci/zot-measure",
+  "updateUrl": "https://acgsci.github.io/zot-measure/updates.json"
+}
