@@ -1,0 +1,7 @@
+{
+  "id": "bay-translate@shanbay.com",
+  "name": "扇贝翻译",
+  "description": "Zotero 阅读辅助、PDF 翻译与结果归档",
+  "repoUrl": "https://github.com/shanbay/shanbay-translate",
+  "updateUrl": "https://apiv3.shanbay.com/bay-translate/zotero/update.json"
+}
