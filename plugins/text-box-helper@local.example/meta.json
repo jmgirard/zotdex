@@ -1,0 +1,8 @@
+{
+  "id": "text-box-helper@local.example",
+  "name": "Text Box Helper",
+  "description": "Lets an AI assistant add text boxes and drawings to PDFs, marks the words you have looked up everywhere in the PDF, plays words on YouGlish, and opens a chat with Claude. Sends nothing by itself.",
+  "homepage": "https://github.com/GiorgiZanqaidze/zotero-text-box-helper",
+  "repoUrl": "https://github.com/GiorgiZanqaidze/zotero-text-box-helper",
+  "updateUrl": "https://raw.githubusercontent.com/GiorgiZanqaidze/zotero-text-box-helper/main/updates.json"
+}
