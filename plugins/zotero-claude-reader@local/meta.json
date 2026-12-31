@@ -1,0 +1,8 @@
+{
+  "id": "zotero-claude-reader@local",
+  "name": "Claude Reader",
+  "description": "Ask Claude Code about passages, formulas and figures without leaving the Zotero reader.",
+  "homepage": "https://github.com/dukechain2333/zotero-claude-reader",
+  "repoUrl": "https://github.com/dukechain2333/zotero-claude-reader",
+  "updateUrl": "https://github.com/dukechain2333/zotero-claude-reader/releases/latest/download/updates.json"
+}
