@@ -1,0 +1,7 @@
+{
+  "id": "mineru-local@local.zotero",
+  "name": "Zotero MinerU",
+  "description": "Parse PDF and CAJ files locally or in MinerU Cloud, export Markdown and images, and upload selected papers to Gemini Notebook.",
+  "repoUrl": "https://github.com/linyang78/zotero-mineru",
+  "updateUrl": "https://raw.githubusercontent.com/linyang78/zotero-mineru/main/updates.json"
+}
