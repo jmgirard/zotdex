@@ -1,0 +1,8 @@
+{
+  "id": "altmetric@zotero-tools.local",
+  "name": "Altmetric for Zotero",
+  "description": "See Altmetric Attention Scores, sources and detailed reports in the item pane and library columns.",
+  "homepage": "https://github.com/skymagician/zotero-altmetric",
+  "repoUrl": "https://github.com/skymagician/zotero-altmetric",
+  "updateUrl": "https://github.com/skymagician/zotero-altmetric/releases/latest/download/updates.json"
+}
