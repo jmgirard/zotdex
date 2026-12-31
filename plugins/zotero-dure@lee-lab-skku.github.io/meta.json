@@ -1,0 +1,7 @@
+{
+  "id": "zotero-dure@lee-lab-skku.github.io",
+  "name": "Zotero Dure",
+  "description": "Distribute lab Zotero preferences and add-ons through a shared group library.",
+  "repoUrl": "https://github.com/lee-lab-skku/zotero-dure",
+  "updateUrl": "https://github.com/lee-lab-skku/zotero-dure/releases/latest/download/update.json"
+}
