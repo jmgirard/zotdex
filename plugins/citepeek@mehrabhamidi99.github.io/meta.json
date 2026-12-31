@@ -1,0 +1,8 @@
+{
+  "id": "citepeek@mehrabhamidi99.github.io",
+  "name": "CitePeek",
+  "description": "Click citations in Zotero PDFs to preview, explore, cite and save papers. Read section outlines and follow figures without losing your place.",
+  "homepage": "https://mehrabhamidi99.github.io/zotero-citepeek/",
+  "repoUrl": "https://github.com/MehrabHamidi99/zotero-citepeek",
+  "updateUrl": "https://github.com/MehrabHamidi99/zotero-citepeek/releases/latest/download/updates.json"
+}
