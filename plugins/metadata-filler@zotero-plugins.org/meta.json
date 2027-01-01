@@ -1,0 +1,8 @@
+{
+  "id": "metadata-filler@zotero-plugins.org",
+  "name": "Metadata Filler for Zotero",
+  "description": "Finds items with missing or wrong metadata and fixes them from registries and the PDF itself, with every value checked against the page.",
+  "homepage": "https://github.com/veale/metadata-filler-for-zotero",
+  "repoUrl": "https://github.com/veale/metadata-filler-for-zotero",
+  "updateUrl": "https://github.com/veale/metadata-filler-for-zotero/releases/latest/download/update.json"
+}
