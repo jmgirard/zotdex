@@ -1,0 +1,8 @@
+{
+  "id": "linkopen@linkopen.app",
+  "name": "LinkOpen",
+  "description": "Copy a link to a Zotero item that stays clickable in Slack, Notion, GitHub and email.",
+  "homepage": "https://linkopen.app",
+  "repoUrl": "https://github.com/inlife/zotero-linkopen",
+  "updateUrl": "https://github.com/inlife/zotero-linkopen/releases/latest/download/update.json"
+}
