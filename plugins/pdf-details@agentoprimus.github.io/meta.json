@@ -1,0 +1,8 @@
+{
+  "id": "pdf-details@agentoprimus.github.io",
+  "name": "PDF Details",
+  "description": "Writes title, authors, year and DOI from Zotero into the PDF files themselves, with a preview and undo.",
+  "homepage": "https://github.com/agentoprimus/zotero-pdf-details",
+  "repoUrl": "https://github.com/agentoprimus/zotero-pdf-details",
+  "updateUrl": "https://github.com/agentoprimus/zotero-pdf-details/releases/latest/download/update.json"
+}
