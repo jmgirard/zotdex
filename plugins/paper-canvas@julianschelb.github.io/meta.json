@@ -1,0 +1,8 @@
+{
+  "id": "paper-canvas@julianschelb.github.io",
+  "name": "Paper Canvas",
+  "description": "Arrange papers, PDF pages, notes and images on named canvases in Zotero.",
+  "homepage": "https://github.com/julianschelb/zotero-paper-canvas",
+  "repoUrl": "https://github.com/julianschelb/zotero-paper-canvas",
+  "updateUrl": "https://github.com/julianschelb/zotero-paper-canvas/releases/latest/download/updates.json"
+}
