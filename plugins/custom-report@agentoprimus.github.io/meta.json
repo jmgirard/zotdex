@@ -1,0 +1,8 @@
+{
+  "id": "custom-report@agentoprimus.github.io",
+  "name": "Custom Report",
+  "description": "Reports with only the parts you want: choose fields, notes and tags, sort, print or save as HTML.",
+  "homepage": "https://github.com/agentoprimus/zotero-custom-report",
+  "repoUrl": "https://github.com/agentoprimus/zotero-custom-report",
+  "updateUrl": "https://github.com/agentoprimus/zotero-custom-report/releases/latest/download/update.json"
+}
