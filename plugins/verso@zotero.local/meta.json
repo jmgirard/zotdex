@@ -1,0 +1,7 @@
+{
+  "id": "verso@zotero.local",
+  "name": "Verso",
+  "description": "Ask Codex about a passage in Zotero and return to the discussion from the PDF margin.",
+  "repoUrl": "https://github.com/Em-perseon/zotero-verso",
+  "updateUrl": "https://raw.githubusercontent.com/Em-perseon/zotero-verso/main/updates.json"
+}
