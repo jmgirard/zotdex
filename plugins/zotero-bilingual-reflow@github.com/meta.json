@@ -1,0 +1,8 @@
+{
+  "id": "zotero-bilingual-reflow@github.com",
+  "name": "Zotero Bilingual Reflow",
+  "description": "One-click MinerU-powered single-column bilingual reflow PDF export and auto-attachment for Zotero.",
+  "homepage": "https://github.com/mistmoon1004/zotero-bilingual-reflow",
+  "repoUrl": "https://github.com/mistmoon1004/zotero-bilingual-reflow",
+  "updateUrl": "https://raw.githubusercontent.com/mistmoon1004/zotero-bilingual-reflow/main/updates.json"
+}
