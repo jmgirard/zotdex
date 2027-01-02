@@ -1,0 +1,8 @@
+{
+  "id": "space-preview@zoteroquicklook.local",
+  "name": "Zotero Quick Look",
+  "description": "Press Space to preview attachments and notes on macOS.",
+  "homepage": "https://github.com/skymagician/zotero-quick-look",
+  "repoUrl": "https://github.com/skymagician/zotero-quick-look",
+  "updateUrl": "https://github.com/skymagician/zotero-quick-look/releases/latest/download/updates.json"
+}
