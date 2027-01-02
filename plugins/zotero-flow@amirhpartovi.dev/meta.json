@@ -1,0 +1,8 @@
+{
+  "id": "zotero-flow@amirhpartovi.dev",
+  "name": "Zotero Flow",
+  "description": "A Flow-inspired focus & reading companion for Zotero — a Pomodoro timer, streaks and statistics, ambient soundscapes, and auto-scroll, inside the reader where your papers already live.",
+  "homepage": "https://github.com/AmirHPartovi/zotero-flow#readme",
+  "repoUrl": "https://github.com/AmirHPartovi/zotero-flow",
+  "updateUrl": "https://AmirHPartovi.github.io/zotero-flow/update-beta.json"
+}
